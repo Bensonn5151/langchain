@@ -1,0 +1,4 @@
+langchain-course/
+.env
+venv/
+__pycache__/
